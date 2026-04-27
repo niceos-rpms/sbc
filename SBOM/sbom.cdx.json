@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.bluez.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "sbc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sbc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9d6808cb6f684a4dd44b05bfd40538ae181daf52572e348599eec6c7bd7d6678"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4c2a71a469d0df45e1562f1e1cea429c933e30f4dcf8adb2ed59681a31c746e"
+        }
+      ],
+      "purl": "pkg:rpm/sbc@2.1-1",
+      "type": "library",
+      "version": "2.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "426633cabd7c798236443516dfa8335b47e004b0ef37ff107e0c7ead3299fcc2"
+        }
+      ],
+      "name": "sbc-2.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sbc-2.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.bluez.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "sbc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sbc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9d6808cb6f684a4dd44b05bfd40538ae181daf52572e348599eec6c7bd7d6678"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b4c2a71a469d0df45e1562f1e1cea429c933e30f4dcf8adb2ed59681a31c746e"
+        }
+      ],
+      "purl": "pkg:rpm/sbc@2.1-1",
+      "type": "library",
+      "version": "2.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

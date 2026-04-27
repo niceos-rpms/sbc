@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sbc-2.1.tar.xz",
+      "gost12": "11cd9ed427482d12e72443a2d4cfd0d304015e49838e2262ce556535550b0155",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sbc-2.1.tar.xz",
+      "remote_url": "http://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz",
+      "sha256": "426633cabd7c798236443516dfa8335b47e004b0ef37ff107e0c7ead3299fcc2",
+      "size": 272116,
+      "token": "http://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz",
+      "wanted": "sbc-2.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "sbc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.1-1",
+    "name": "sbc",
+    "release": "1",
+    "version": "2.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "sbc.spec",
+    "gost12": "ee44643914ad4763f53300f692eb07b964305dcb5abf908caeb11fc60003e39d",
+    "preprocessed_sha256": "0bfb70fb530d215ffe36a708f1dbd1ed8c4d8dd8cc58a1cb30c6c719209309bd",
+    "sha256": "9d6808cb6f684a4dd44b05bfd40538ae181daf52572e348599eec6c7bd7d6678"
+  }
+}

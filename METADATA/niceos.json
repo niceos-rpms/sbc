@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:sbc:sbc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libsndfile-devel",
+      "make"
+    ],
+    "Requires": [
+      "libsbc(x86-64) = 2.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/sbc@2.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b4c2a71a469d0df45e1562f1e1cea429c933e30f4dcf8adb2ed59681a31c746e",
+  "metadata_format": 2,
+  "package_dir": "sbc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/sbc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sbc-2.1.tar.xz",
+        "gost12": "11cd9ed427482d12e72443a2d4cfd0d304015e49838e2262ce556535550b0155",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sbc-2.1.tar.xz",
+        "remote_url": "http://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz",
+        "sha256": "426633cabd7c798236443516dfa8335b47e004b0ef37ff107e0c7ead3299fcc2",
+        "size": 272116,
+        "token": "http://www.kernel.org/pub/linux/bluetooth/sbc-2.1.tar.xz",
+        "wanted": "sbc-2.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1-1",
+    "gost12": "ee44643914ad4763f53300f692eb07b964305dcb5abf908caeb11fc60003e39d",
+    "license": "GPL-2.0-only AND LGPL-2.1-or-later",
+    "name_tag": "sbc",
+    "preprocessed_sha256": "0bfb70fb530d215ffe36a708f1dbd1ed8c4d8dd8cc58a1cb30c6c719209309bd",
+    "release": "1",
+    "sha256": "9d6808cb6f684a4dd44b05bfd40538ae181daf52572e348599eec6c7bd7d6678",
+    "summary": "Bluetooth A2DP SBC audio codec",
+    "url": "http://www.bluez.org",
+    "version": "2.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.bluez.org",
+      "www.kernel.org"
+    ]
+  }
+}
